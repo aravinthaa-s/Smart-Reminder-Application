@@ -1,0 +1,113 @@
+.reminder-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.reminder-card.completed {
+  opacity: 0.6;
+}
+.reminder-card.overdue {
+  border-color: rgba(239, 68, 68, 0.3) !important;
+}
+.reminder-card-left {
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+.reminder-check {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: var(--transition);
+  padding: 0;
+  display: flex;
+}
+.reminder-check:hover {
+  color: var(--accent-green);
+  transform: scale(1.15);
+}
+.reminder-check.checked {
+  color: var(--accent-green);
+}
+.check-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--text-muted);
+  transition: var(--transition);
+}
+.reminder-check:hover .check-circle {
+  border-color: var(--accent-green);
+  background: rgba(16, 185, 129, 0.15);
+}
+.reminder-card-body {
+  flex: 1;
+  min-width: 0;
+}
+.reminder-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.35rem;
+}
+.reminder-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.reminder-title.line-through {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+.reminder-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+.reminder-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.reminder-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+.reminder-overdue-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--accent-red);
+  letter-spacing: 0.04em;
+}
+.reminder-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+.reminder-delete-btn:hover {
+  color: var(--accent-red) !important;
+  background: rgba(239, 68, 68, 0.1) !important;
+}
+
+@media (max-width: 600px) {
+  .reminder-card {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+  .reminder-card-actions {
+    flex-direction: row;
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

@@ -1,0 +1,42 @@
+.calendar-view {
+  padding: 1.25rem;
+}
+.calendar-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+.calendar-day-list {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--glass-border);
+}
+.calendar-day-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+.calendar-day-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+.calendar-day-item.completed {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+.calendar-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-pink);
+  flex-shrink: 0;
+}
+.calendar-day-item.completed .calendar-dot {
+  background: var(--accent-green);
+}
